@@ -1,0 +1,31 @@
+{
+  "name": "agent-first-nonprofit-starter",
+  "version": "0.1.0",
+  "description": "An agent-first nonprofit website and structured page editor",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/unit.test.js test/integration.test.js",
+    "test:browser": "node --test test/browser.test.js",
+    "demo:agent": "node scripts/agent-demo.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "express": "5.3.0",
+    "express-rate-limit": "8.7.5",
+    "helmet": "8.3.0",
+    "jose": "6.2.19",
+    "oauth4webapi": "3.8.9",
+    "oidc-provider": "9.16.0",
+    "sharp": "0.35.6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2"
+  },
+  "license": "MIT"
+}
